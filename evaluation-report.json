@@ -1,0 +1,112 @@
+{
+  "purpose": "Controlled synthetic illustration of repeated-group validation. These are not real learners or an independent benchmark.",
+  "model": "3-nearest-neighbors with train-only feature standardization; 25% held out",
+  "runs": [
+    {
+      "seed": 11,
+      "fingerprint": true,
+      "rowAccuracy": 0.9791666666666666,
+      "groupAccuracy": 0.5416666666666666,
+      "rowBaseline": 0.5486111111111112,
+      "groupBaseline": 0.4444444444444444,
+      "rowSharedGroups": 68,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 11,
+      "fingerprint": false,
+      "rowAccuracy": 0.625,
+      "groupAccuracy": 0.5972222222222222,
+      "rowBaseline": 0.5486111111111112,
+      "groupBaseline": 0.4444444444444444,
+      "rowSharedGroups": 68,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 23,
+      "fingerprint": true,
+      "rowAccuracy": 0.9930555555555556,
+      "groupAccuracy": 0.5208333333333334,
+      "rowBaseline": 0.5069444444444444,
+      "groupBaseline": 0.5555555555555556,
+      "rowSharedGroups": 62,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 23,
+      "fingerprint": false,
+      "rowAccuracy": 0.5625,
+      "groupAccuracy": 0.6111111111111112,
+      "rowBaseline": 0.5069444444444444,
+      "groupBaseline": 0.5555555555555556,
+      "rowSharedGroups": 62,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 42,
+      "fingerprint": true,
+      "rowAccuracy": 0.9930555555555556,
+      "groupAccuracy": 0.7013888888888888,
+      "rowBaseline": 0.6666666666666666,
+      "groupBaseline": 0.6111111111111112,
+      "rowSharedGroups": 66,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 42,
+      "fingerprint": false,
+      "rowAccuracy": 0.625,
+      "groupAccuracy": 0.6458333333333334,
+      "rowBaseline": 0.6666666666666666,
+      "groupBaseline": 0.6111111111111112,
+      "rowSharedGroups": 66,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 71,
+      "fingerprint": true,
+      "rowAccuracy": 1,
+      "groupAccuracy": 0.5208333333333334,
+      "rowBaseline": 0.5138888888888888,
+      "groupBaseline": 0.5,
+      "rowSharedGroups": 64,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 71,
+      "fingerprint": false,
+      "rowAccuracy": 0.5833333333333334,
+      "groupAccuracy": 0.5694444444444444,
+      "rowBaseline": 0.5138888888888888,
+      "groupBaseline": 0.5,
+      "rowSharedGroups": 64,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 109,
+      "fingerprint": true,
+      "rowAccuracy": 1,
+      "groupAccuracy": 0.6111111111111112,
+      "rowBaseline": 0.6319444444444444,
+      "groupBaseline": 0.5,
+      "rowSharedGroups": 63,
+      "groupSharedGroups": 0
+    },
+    {
+      "seed": 109,
+      "fingerprint": false,
+      "rowAccuracy": 0.6597222222222222,
+      "groupAccuracy": 0.6111111111111112,
+      "rowBaseline": 0.6319444444444444,
+      "groupBaseline": 0.5,
+      "rowSharedGroups": 63,
+      "groupSharedGroups": 0
+    }
+  ],
+  "limits": [
+    "Data generator intentionally encodes identity in eight profile features.",
+    "Only five seeds; no confidence intervals or independent real-world validation.",
+    "Row and group splits have different held-out populations; the gap is descriptive, not a causal estimate.",
+    "Time leakage, feature semantics and correct group definition require separate review."
+  ]
+}

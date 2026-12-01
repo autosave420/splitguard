@@ -1,0 +1,1 @@
+{"name":"splitguard","version":"1.0.0","private":true,"description":"A local ML validation lab for grouped data","license":"MIT","scripts":{"test":"node --test core.test.cjs","evaluate":"node evaluate.cjs","start":"node server.cjs"}}
